@@ -1,6 +1,6 @@
 {
-  "started_at_utc": "2026-12-13T16:45:36+00:00",
-  "completed_at_utc": "2026-12-13T16:49:23+00:00",
+  "started_at_utc": "2026-12-14T18:03:57+00:00",
+  "completed_at_utc": "2026-12-14T18:07:47+00:00",
   "history_days": 180,
   "countries": [
     "DE",
@@ -11,7 +11,7 @@
   ],
   "regions_count": 88,
   "rows_count": 15928,
-  "alerts_count": 1129,
-  "data_start_date": "2026-06-17",
-  "data_end_date": "2026-12-14"
+  "alerts_count": 1130,
+  "data_start_date": "2026-06-18",
+  "data_end_date": "2026-12-15"
 }

@@ -3,9 +3,9 @@
     "country": "FR",
     "region_code": "FR-11",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-06-28",
-    "n_days": 12,
+    "n_days": 11,
     "max_level": 3,
     "max_tmax_c": 41.08
   },
@@ -283,9 +283,9 @@
     "country": "FR",
     "region_code": "FR-84",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-07-20",
-    "n_days": 34,
+    "n_days": 33,
     "max_level": 3,
     "max_tmax_c": 41.45
   },
@@ -643,9 +643,9 @@
     "country": "FR",
     "region_code": "FR-75",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-06-30",
-    "n_days": 14,
+    "n_days": 13,
     "max_level": 3,
     "max_tmax_c": 43.9
   },
@@ -773,9 +773,9 @@
     "country": "FR",
     "region_code": "FR-24",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-06-30",
-    "n_days": 14,
+    "n_days": 13,
     "max_level": 3,
     "max_tmax_c": 42.55
   },
@@ -933,9 +933,9 @@
     "country": "FR",
     "region_code": "FR-27",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-06-30",
-    "n_days": 14,
+    "n_days": 13,
     "max_level": 2,
     "max_tmax_c": 39.75
   },
@@ -1113,9 +1113,9 @@
     "country": "FR",
     "region_code": "FR-52",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-06-28",
-    "n_days": 12,
+    "n_days": 11,
     "max_level": 3,
     "max_tmax_c": 44.54
   },
@@ -1413,9 +1413,9 @@
     "country": "FR",
     "region_code": "FR-76",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-07-24",
-    "n_days": 38,
+    "n_days": 37,
     "max_level": 3,
     "max_tmax_c": 41.86
   },
@@ -1633,9 +1633,9 @@
     "country": "ES",
     "region_code": "ES-51",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-08-26",
-    "n_days": 71,
+    "n_days": 70,
     "max_level": 3,
     "max_tmax_c": 43.83
   },
@@ -1703,9 +1703,9 @@
     "country": "ES",
     "region_code": "ES-57",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-08-23",
-    "n_days": 68,
+    "n_days": 67,
     "max_level": 3,
     "max_tmax_c": 42.96
   },
@@ -2003,9 +2003,9 @@
     "country": "ES",
     "region_code": "ES-54",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-08-23",
-    "n_days": 68,
+    "n_days": 67,
     "max_level": 3,
     "max_tmax_c": 41.96
   },
@@ -2103,9 +2103,9 @@
     "country": "ES",
     "region_code": "ES-07",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-07-25",
-    "n_days": 39,
+    "n_days": 38,
     "max_level": 3,
     "max_tmax_c": 40.52
   },
@@ -2263,9 +2263,9 @@
     "country": "ES",
     "region_code": "ES-59",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-06-27",
-    "n_days": 11,
+    "n_days": 10,
     "max_level": 3,
     "max_tmax_c": 40.43
   },
@@ -2453,9 +2453,9 @@
     "country": "ES",
     "region_code": "ES-52",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-07-24",
-    "n_days": 38,
+    "n_days": 37,
     "max_level": 3,
     "max_tmax_c": 42.32
   },
@@ -2573,9 +2573,9 @@
     "country": "ES",
     "region_code": "ES-55",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-07-12",
-    "n_days": 26,
+    "n_days": 25,
     "max_level": 2,
     "max_tmax_c": 39.12
   },
@@ -2883,9 +2883,9 @@
     "country": "ES",
     "region_code": "ES-29",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-07-24",
-    "n_days": 38,
+    "n_days": 37,
     "max_level": 2,
     "max_tmax_c": 39.4
   },
@@ -3113,9 +3113,9 @@
     "country": "ES",
     "region_code": "ES-32",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-06-30",
-    "n_days": 14,
+    "n_days": 13,
     "max_level": 3,
     "max_tmax_c": 40.33
   },
@@ -3463,9 +3463,9 @@
     "country": "ES",
     "region_code": "ES-27",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-06-27",
-    "n_days": 11,
+    "n_days": 10,
     "max_level": 2,
     "max_tmax_c": 39.28
   },
@@ -3763,19 +3763,19 @@
     "country": "DE",
     "region_code": "DE-13",
     "hazard": "rain",
-    "start_date": "2026-12-14",
-    "end_date": "2026-12-14",
+    "start_date": "2026-12-15",
+    "end_date": "2026-12-15",
     "n_days": 1,
     "max_level": 1,
-    "max_rain_mm": 20.580000000000002
+    "max_rain_mm": 20.15
   },
   {
     "country": "DE",
     "region_code": "DE-08",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-06-28",
-    "n_days": 12,
+    "n_days": 11,
     "max_level": 3,
     "max_tmax_c": 40.55
   },
@@ -4181,6 +4181,16 @@
   },
   {
     "country": "DE",
+    "region_code": "DE-11",
+    "hazard": "rain",
+    "start_date": "2026-12-15",
+    "end_date": "2026-12-15",
+    "n_days": 1,
+    "max_level": 1,
+    "max_rain_mm": 29.900000000000002
+  },
+  {
+    "country": "DE",
     "region_code": "DE-02",
     "hazard": "heat",
     "start_date": "2026-06-18",
@@ -4481,6 +4491,16 @@
   },
   {
     "country": "DE",
+    "region_code": "DE-14",
+    "hazard": "rain",
+    "start_date": "2026-12-15",
+    "end_date": "2026-12-15",
+    "n_days": 1,
+    "max_level": 1,
+    "max_rain_mm": 20.32
+  },
+  {
+    "country": "DE",
     "region_code": "DE-16",
     "hazard": "heat",
     "start_date": "2026-06-19",
@@ -4574,10 +4594,10 @@
     "region_code": "DE-16",
     "hazard": "cold",
     "start_date": "2026-12-12",
-    "end_date": "2026-12-14",
-    "n_days": 3,
-    "max_level": 2,
-    "min_tmin_c": -6.83
+    "end_date": "2026-12-13",
+    "n_days": 2,
+    "max_level": 1,
+    "min_tmin_c": -0.43
   },
   {
     "country": "DE",
@@ -4648,6 +4668,16 @@
     "n_days": 1,
     "max_level": 1,
     "max_rain_mm": 22.28
+  },
+  {
+    "country": "DE",
+    "region_code": "DE-16",
+    "hazard": "rain",
+    "start_date": "2026-12-15",
+    "end_date": "2026-12-15",
+    "n_days": 1,
+    "max_level": 1,
+    "max_rain_mm": 31.3
   },
   {
     "country": "DE",
@@ -4751,21 +4781,11 @@
   },
   {
     "country": "DE",
-    "region_code": "DE-06",
-    "hazard": "rain",
-    "start_date": "2026-12-14",
-    "end_date": "2026-12-14",
-    "n_days": 1,
-    "max_level": 1,
-    "max_rain_mm": 20.009999999999998
-  },
-  {
-    "country": "DE",
     "region_code": "DE-05",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-06-28",
-    "n_days": 12,
+    "n_days": 11,
     "max_level": 2,
     "max_tmax_c": 39.05
   },
@@ -4984,10 +5004,10 @@
     "region_code": "DE-12",
     "hazard": "cold",
     "start_date": "2026-12-12",
-    "end_date": "2026-12-14",
-    "n_days": 3,
+    "end_date": "2026-12-15",
+    "n_days": 4,
     "max_level": 1,
-    "min_tmin_c": -4.9
+    "min_tmin_c": -4.25
   },
   {
     "country": "DE",
@@ -5048,6 +5068,16 @@
     "n_days": 1,
     "max_level": 1,
     "max_rain_mm": 25.96
+  },
+  {
+    "country": "DE",
+    "region_code": "DE-12",
+    "hazard": "rain",
+    "start_date": "2026-12-15",
+    "end_date": "2026-12-15",
+    "n_days": 1,
+    "max_level": 1,
+    "max_rain_mm": 20.259999999999998
   },
   {
     "country": "DE",
@@ -5521,16 +5551,6 @@
   },
   {
     "country": "DE",
-    "region_code": "DE-15",
-    "hazard": "rain",
-    "start_date": "2026-12-14",
-    "end_date": "2026-12-14",
-    "n_days": 1,
-    "max_level": 1,
-    "max_rain_mm": 31.919999999999995
-  },
-  {
-    "country": "DE",
     "region_code": "DE-10",
     "hazard": "heat",
     "start_date": "2026-06-26",
@@ -5584,8 +5604,8 @@
     "region_code": "DE-10",
     "hazard": "cold",
     "start_date": "2026-12-11",
-    "end_date": "2026-12-14",
-    "n_days": 4,
+    "end_date": "2026-12-13",
+    "n_days": 3,
     "max_level": 1,
     "min_tmin_c": -1.21
   },
@@ -5950,16 +5970,6 @@
     "max_rain_mm": 31.769999999999996
   },
   {
-    "country": "DE",
-    "region_code": "DE-03",
-    "hazard": "rain",
-    "start_date": "2026-12-14",
-    "end_date": "2026-12-14",
-    "n_days": 1,
-    "max_level": 1,
-    "max_rain_mm": 23.96
-  },
-  {
     "country": "IT",
     "region_code": "IT-15",
     "hazard": "heat",
@@ -5998,16 +6008,6 @@
     "n_days": 1,
     "max_level": 3,
     "max_rain_mm": 81.72
-  },
-  {
-    "country": "IT",
-    "region_code": "IT-15",
-    "hazard": "rain",
-    "start_date": "2026-12-14",
-    "end_date": "2026-12-14",
-    "n_days": 1,
-    "max_level": 1,
-    "max_rain_mm": 22.04
   },
   {
     "country": "IT",
@@ -6163,9 +6163,9 @@
     "country": "IT",
     "region_code": "IT-13",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-07-23",
-    "n_days": 37,
+    "n_days": 36,
     "max_level": 3,
     "max_tmax_c": 42.03
   },
@@ -6213,9 +6213,9 @@
     "country": "IT",
     "region_code": "IT-05",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-07-20",
-    "n_days": 34,
+    "n_days": 33,
     "max_level": 2,
     "max_tmax_c": 37.09
   },
@@ -6503,9 +6503,9 @@
     "country": "IT",
     "region_code": "IT-09",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-07-21",
-    "n_days": 35,
+    "n_days": 34,
     "max_level": 2,
     "max_tmax_c": 38.04
   },
@@ -6823,9 +6823,9 @@
     "country": "IT",
     "region_code": "IT-07",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-07-01",
-    "n_days": 15,
+    "n_days": 14,
     "max_level": 2,
     "max_tmax_c": 38.2
   },
@@ -6933,9 +6933,9 @@
     "country": "IT",
     "region_code": "IT-16",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-08-16",
-    "n_days": 61,
+    "n_days": 60,
     "max_level": 3,
     "max_tmax_c": 40.88
   },
@@ -7503,9 +7503,9 @@
     "country": "IT",
     "region_code": "IT-06",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-07-07",
-    "n_days": 21,
+    "n_days": 20,
     "max_level": 2,
     "max_tmax_c": 37.34
   },
@@ -8113,9 +8113,9 @@
     "country": "IT",
     "region_code": "IT-18",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-07-25",
-    "n_days": 39,
+    "n_days": 38,
     "max_level": 3,
     "max_tmax_c": 40.14
   },
@@ -8493,9 +8493,9 @@
     "country": "IT",
     "region_code": "IT-02",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-07-01",
-    "n_days": 15,
+    "n_days": 14,
     "max_level": 2,
     "max_tmax_c": 36.4
   },
@@ -8763,9 +8763,9 @@
     "country": "PT",
     "region_code": "PT-18",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-06-24",
-    "n_days": 8,
+    "n_days": 7,
     "max_level": 2,
     "max_tmax_c": 38.92
   },
@@ -9043,9 +9043,9 @@
     "country": "PT",
     "region_code": "PT-19",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-06-21",
-    "n_days": 5,
+    "n_days": 4,
     "max_level": 1,
     "max_tmax_c": 32.69
   },
@@ -9303,9 +9303,9 @@
     "country": "PT",
     "region_code": "PT-16",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-06-24",
-    "n_days": 8,
+    "n_days": 7,
     "max_level": 2,
     "max_tmax_c": 38.31
   },
@@ -9573,9 +9573,9 @@
     "country": "PT",
     "region_code": "PT-08",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-06-24",
-    "n_days": 8,
+    "n_days": 7,
     "max_level": 2,
     "max_tmax_c": 39.26
   },
@@ -9663,9 +9663,9 @@
     "country": "PT",
     "region_code": "PT-06",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-06-24",
-    "n_days": 8,
+    "n_days": 7,
     "max_level": 3,
     "max_tmax_c": 41.06
   },
@@ -9803,9 +9803,9 @@
     "country": "PT",
     "region_code": "PT-03",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-06-24",
-    "n_days": 8,
+    "n_days": 7,
     "max_level": 2,
     "max_tmax_c": 37.18
   },
@@ -10683,9 +10683,9 @@
     "country": "PT",
     "region_code": "PT-11",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-06-24",
-    "n_days": 8,
+    "n_days": 7,
     "max_level": 2,
     "max_tmax_c": 38.25
   },
@@ -10843,9 +10843,9 @@
     "country": "PT",
     "region_code": "PT-07",
     "hazard": "heat",
-    "start_date": "2026-06-17",
+    "start_date": "2026-06-18",
     "end_date": "2026-06-24",
-    "n_days": 8,
+    "n_days": 7,
     "max_level": 2,
     "max_tmax_c": 35.81
   },
@@ -11288,5 +11288,15 @@
     "n_days": 1,
     "max_level": 1,
     "max_rain_mm": 22.28
+  },
+  {
+    "country": "PT",
+    "region_code": "PT-23",
+    "hazard": "rain",
+    "start_date": "2026-12-15",
+    "end_date": "2026-12-15",
+    "n_days": 1,
+    "max_level": 1,
+    "max_rain_mm": 28.509999999999998
   }
 ]
